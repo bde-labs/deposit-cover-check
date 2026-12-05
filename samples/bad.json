@@ -1,0 +1,149 @@
+{
+  "people": [
+    {
+      "id": "a"
+    },
+    {
+      "id": "b"
+    },
+    {
+      "id": "c"
+    }
+  ],
+  "banks": [
+    {
+      "id": "bank1",
+      "charter_id": "ch1"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ab",
+      "bank": "bank1",
+      "category": "joint",
+      "balance": 15000000,
+      "owners": [
+        "a",
+        "b"
+      ],
+      "joint": {
+        "natural_persons": true,
+        "each_signed_or_access": true,
+        "equal_withdrawal": true,
+        "is_cd": false
+      }
+    },
+    {
+      "id": "ac",
+      "bank": "bank1",
+      "category": "joint",
+      "balance": 20000000,
+      "owners": [
+        "a",
+        "c"
+      ],
+      "joint": {
+        "natural_persons": true,
+        "each_signed_or_access": true,
+        "equal_withdrawal": true,
+        "is_cd": false
+      }
+    },
+    {
+      "id": "abc",
+      "bank": "bank1",
+      "category": "joint",
+      "balance": 37500000,
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "joint": {
+        "natural_persons": true,
+        "each_signed_or_access": true,
+        "equal_withdrawal": true,
+        "is_cd": false
+      }
+    },
+    {
+      "id": "trust1",
+      "bank": "bank1",
+      "category": "trust",
+      "balance": 140000000,
+      "owners": [
+        "a"
+      ],
+      "trust": {
+        "grantors": [
+          "a"
+        ],
+        "beneficiaries": [
+          {
+            "id": "u",
+            "kind": "person",
+            "contingent": false
+          },
+          {
+            "id": "v",
+            "kind": "person",
+            "contingent": false
+          },
+          {
+            "id": "w",
+            "kind": "person",
+            "contingent": false
+          },
+          {
+            "id": "x",
+            "kind": "person",
+            "contingent": false
+          },
+          {
+            "id": "y",
+            "kind": "person",
+            "contingent": false
+          },
+          {
+            "id": "z",
+            "kind": "person",
+            "contingent": false
+          }
+        ]
+      }
+    }
+  ],
+  "stated": {
+    "by_person_bank_category": [
+      {
+        "person": "a",
+        "charter_id": "ch1",
+        "category": "joint",
+        "insured": 30000000,
+        "uninsured": 0
+      },
+      {
+        "person": "b",
+        "charter_id": "ch1",
+        "category": "joint",
+        "insured": 20000000,
+        "uninsured": 0
+      },
+      {
+        "person": "c",
+        "charter_id": "ch1",
+        "category": "joint",
+        "insured": 22500000,
+        "uninsured": 0
+      },
+      {
+        "person": "a",
+        "charter_id": "ch1",
+        "category": "trust",
+        "insured": 140000000,
+        "uninsured": 0
+      }
+    ],
+    "household_uninsured": 0
+  }
+}
